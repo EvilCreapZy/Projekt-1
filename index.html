@@ -1,39 +1,62 @@
 <!doctype html>
-<html lang="de">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EvilCreapZy · Projekt 1</title>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>SEITZ — Industrielle Filtration | Designstudie</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#080a16;color:#fff;font:16px system-ui;min-height:100svh;display:flex;flex-direction:column;padding:0 7vw}canvas{position:fixed;inset:0;z-index:-1;width:100%;height:100%}header,footer{display:flex;align-items:center;justify-content:space-between;padding:28px 0;font:14px monospace}header{border-bottom:1px solid #ffffff30}b{color:#a7f4df;font-size:23px}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}main{margin:auto 0;padding:60px 0}small,footer{color:#a7f4df;letter-spacing:2px}h1{font-size:clamp(34px,10.6vw,175px);letter-spacing:-.075em;margin:12px 0 32px;line-height:1.05}span{color:#a7f4df}button{background:#a7f4df;color:#070b15;border:0;border-radius:40px;padding:16px 25px;font:bold 16px system-ui;cursor:pointer}button:hover{background:white}footer{font-size:11px}
-</style>
-<canvas aria-hidden="true"></canvas>
-<header><b>✳ ECZ</b><a href="https://github.com/EvilCreapZy">GitHub ↗</a></header>
-<main><small>HALLO, ICH BIN</small><h1>EvilCreapZy<span>.</span></h1>
-<button>Neuer Sternenhimmel ✦</button></main>
-<footer>PROJEKT 01 <output aria-live="polite"></output></footer>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:#061317;color:#f5fbfb;font:16px/1.55 Arial,sans-serif;--mint:#53efd1;--line:#ffffff26;--pad:max(6vw,(100vw - 1440px)/2)}a,button{color:inherit;text-decoration:none;cursor:pointer}button,input{font:inherit;background:none;border:0;color:inherit}a,button,article{transition:.28s}header,nav,.row,footer,.brand{display:flex;align-items:center;justify-content:space-between;gap:24px}header{position:sticky;top:0;background:#061317f5;z-index:5;height:82px;padding:0 var(--pad);border-bottom:1px solid var(--line);font-size:14px}.brand{font:bold 30px Arial;letter-spacing:-2px;gap:12px}.brand i{width:32px;height:26px;transform:skew(-25deg);background:repeating-linear-gradient(var(--mint) 0 6px,transparent 6px 10px)}nav{gap:3vw}a:hover,button:hover,summary:hover,em{color:var(--mint)}em{font-style:normal}.cta{display:inline-flex;align-items:center;justify-content:center;gap:28px;background:var(--mint);color:#05201f;padding:15px 23px;border-radius:6px;font-size:15px;font-weight:bold}.cta:hover{background:white;color:#071619;transform:translateY(-3px)}header .cta{padding:10px 18px}.cta:after{content:'↗';font-size:19px;line-height:1}#menu{display:none}
+section,footer{padding:88px var(--pad);border-bottom:1px solid var(--line)}.hero{isolation:isolate;position:relative;overflow:hidden;padding-block:0;background:radial-gradient(ellipse at 82% 55%,#104849,transparent 52%),#061317}.intro{min-height:clamp(510px,70svh,820px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:64px 0}canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}small,label,.meta,output{font:12px/1.5 monospace;text-transform:uppercase;letter-spacing:.13em;color:var(--mint)}small:before{content:'';display:inline-block;width:28px;height:1px;background:currentColor;vertical-align:middle;margin-right:13px}h1,h2,h3,p{margin:0}h1,h2{font-weight:500;line-height:1.02;letter-spacing:-.065em}h1{font-size:clamp(60px,7.3vw,124px);margin:26px 0}p{color:#aec2c5;max-width:49ch}.intro p{font-size:clamp(17px,1.35vw,22px);max-width:38ch;margin-bottom:32px}.meta{border-top:1px solid var(--line);padding:22px 0;color:#b1c6c7;font-size:11px}.controls{display:flex;align-items:center;gap:14px}.controls button{width:40px;height:40px;border:1px solid #ffffff50;border-radius:50%;font:21px Arial}.controls button:hover{border-color:var(--mint)}h2{font-size:clamp(40px,4.7vw,80px);margin:18px 0 38px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}article{padding:30px;background:linear-gradient(135deg,#10292e,#0a1e22);border:1px solid var(--line);border-radius:8px}article:hover{transform:translateY(-4px);border-color:#53efd180}h3{font-size:26px;letter-spacing:-.04em;font-weight:500;margin:24px 0 10px}select,input{font:16px Arial;color:white;border:1px solid #ffffff50;background:#0b2125;padding:13px;border-radius:5px;max-width:100%}.split{display:grid;grid-template-columns:1fr 1.15fr;gap:6vw;background:#091c20}details{border-top:1px solid var(--line);padding:22px 0}summary{cursor:pointer;list-style:none;font-size:20px;display:flex;gap:22px;justify-content:space-between}summary:after{content:'+';color:var(--mint)}details[open] summary:after{content:'−'}details p{margin-top:16px;animation:show .45s}#kontakt{background:linear-gradient(120deg,#0f4745,#091e24)}footer{font-size:14px;flex-wrap:wrap;padding-block:36px;color:#bbcdce}@keyframes show{from{opacity:0;transform:translateY(14px)}}.visible{animation:show .7s ease-out}#kontakt h2{margin-bottom:0}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}#menu{display:block;font-size:24px}nav{display:none;position:absolute;top:100%;left:0;right:0;background:#0a2328;padding:26px;flex-direction:column;gap:20px}nav.open{display:flex}header{height:68px;gap:12px}header .cta{margin-left:auto;font-size:13px;gap:12px}.brand{font-size:24px}.brand i{width:24px}}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.intro{padding:48px 0 245px;min-height:0}h1{font-size:12vw}.intro p{font-size:16px}canvas{top:auto;height:265px;bottom:75px}.meta{font-size:9px;gap:6px}.meta>a{display:none}.controls{gap:8px}.controls button{width:34px;height:34px}section{padding-block:58px}.row:not(.meta){flex-direction:column;align-items:flex-start;margin-bottom:24px}h2{margin-bottom:12px}small{font-size:10px}header .cta{padding:9px}.brand{gap:8px}output{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style></head>
+<body id="top"><header><a class="brand" href="#top"><i></i>SEITZ</a><nav id="nav"><a href="#produkte">Produkte</a><a href="#service">Service</a><a href="#unternehmen">Über uns</a><a href="#wissen">Wissen</a><a href="#faq">FAQ</a></nav><a class="cta" href="#kontakt">Kontakt</a><button id="menu" aria-label="Menü" aria-expanded="false" aria-controls="nav">☰</button></header>
+<main><section class="hero"><canvas aria-hidden="true"></canvas><div class="intro visible"><small>Industriefiltration · Designstudie</small><h1>Präzision in<br><em>jeder Faser.</em></h1><p>Filtervliese für die Metallbearbeitung. Finden Sie das passende Material für Ihre Anlage und Ihren Prozess.</p><a class="cta" href="#produkte">Produkte entdecken</a></div>
+<div class="row meta"><a href="#service">↓ &nbsp; Unser Service</a><output></output><div class="controls"><button aria-label="Vorheriges Material">←</button><button aria-label="Nächstes Material">→</button></div></div></section>
+<section id="produkte"><div class="row"><div><small>Sortiment</small><h2>Unsere Filtervliese</h2></div><select aria-label="Nach Material filtern"><option>Alle Materialien</option><option>Naturfasern</option><option>Polyester</option><option>Polypropylen</option></select></div><div class="grid"></div></section>
+<section class="split" id="service"><div><small>Service</small><h2>Welches Vlies passt?</h2><p>Mit diesen Angaben kann das Seitz-Team Ihre Anwendung besser einschätzen.</p></div><div>
+<details open><summary>01 　Bearbeitungsverfahren</summary><p>Beschreiben Sie, ob Sie schleifen, drehen oder fräsen und welche Werkstoffe Sie bearbeiten.</p></details>
+<details><summary>02 　Anlage und Medium</summary><p>Halten Sie den Anlagentyp, den Durchsatz und Angaben zum eingesetzten Öl oder zur Emulsion bereit.</p></details>
+<details><summary>03 　Rollenmaße und Ziel</summary><p>Welche Breite, Lauflänge und welchen Kerndurchmesser benötigen Sie? Nennen Sie auch Ihr Ziel, etwa längere Wechselintervalle.</p></details></div></section>
+<section id="unternehmen"><small>Über Seitz</small><h2>Filtration für die Industrie.</h2><div class="row"><p>Die Seitz GmbH bietet Filtermedien für industrielle Anwendungen an. Je nach Verfahren kommen Naturfasern, Polyester oder Polypropylen zum Einsatz.</p><a href="https://www.seitzcompany.com/"><em>Zur offiziellen Firmenwebsite ↗</em></a></div></section>
+<section class="split" id="wissen"><div><small>Wissen</small><h2>Aus der Praxis</h2><input type="search" aria-label="Beiträge suchen" placeholder="Beiträge suchen …"></div><div>
+<details><summary>Was bedeutet Flächengewicht?</summary><p>Das Flächengewicht gibt die Masse eines Quadratmeters Vlies in Gramm an. Die Filterfeinheit lässt sich daraus allein nicht ablesen. Auch Faserdurchmesser und Struktur spielen eine Rolle.</p></details>
+<details><summary>Wie funktioniert Tiefenfiltration?</summary><p>Partikel lagern sich auch zwischen den Fasern im Inneren des Mediums ab. Diese räumliche Struktur nutzt zum Beispiel die FK-Serie.</p></details>
+<details><summary>Wie vergleicht man zwei Filtervliese?</summary><p>Vergleichen Sie unter gleichen Betriebsbedingungen die Reinheit des Filtrats, den Durchsatz und den Vliesverbrauch pro Schicht.</p></details><p hidden>Keine passenden Beiträge gefunden.</p></div></section>
+<section id="faq"><small>FAQ</small><h2>Häufige Fragen</h2><details><summary>Gibt es Filtervlies aus Naturfasern?</summary><p>Ja. Die F-Serie besteht aus Naturfasern und eignet sich unter anderem für Dreh- und Fräsprozesse.</p></details><details><summary>Wo erhalte ich Preise und Lieferzeiten?</summary><p>Wenden Sie sich über die Kontaktseite direkt an Seitz. Geben Sie die gewünschte Serie, Rollenmaße und Menge an.</p></details><details><summary>Ist diese Seite der offizielle Firmenauftritt?</summary><p>Dies ist ein unabhängiger Designentwurf. Die Kontaktlinks führen zur offiziellen Website der Seitz GmbH.</p></details></section>
+<section class="row" id="kontakt"><div><small>Kontakt</small><h2>Ihre Anwendung<br>im Detail.</h2></div><a class="cta" href="https://www.seitzcompany.com/kontakt/">Seitz kontaktieren</a></section></main>
+<footer>Unabhängige Designstudie · EvilCreapZy<a href="https://www.seitzcompany.com/">Produktinformationen von Seitz ↗</a><a href="#top">Nach oben ↑</a></footer>
 <script>
-const c=document.querySelector('canvas'),g=c.getContext('2d');
-let scene=1;
+const $=s=>document.querySelector(s),menu=$('#menu'),nav=$('nav');
+function toggle(open){nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',open);menu.textContent=open?'×':'☰'}
+menu.onclick=()=>toggle(!nav.classList.contains('open'));nav.onclick=()=>toggle(false);document.onkeydown=e=>{if(e.key==='Escape')toggle(false)};
+const series=[['F-Serie',1,'Für die Bearbeitung von Metall beim Drehen, Bohren und Fräsen.'],['F-Jet',2,'Thermisch verfestigtes Vlies mit hoher chemischer Beständigkeit.'],['FK-Serie',2,'Vernadelte Fasern bilden eine dreidimensionale Struktur für die Tiefenfiltration.'],['FP-Serie',3,'Thermisch gebundenes Vlies für chemisch anspruchsvolle Medien.'],['FT-Serie',2,'Thermisch gebundene Fasern für unterschiedliche Bearbeitungsverfahren.'],['FF-Serie',2,'Thermisch verfestigtes Material für den Einsatz als Filtertüte.']];
+const sel=$('select'),materials=Array.from(sel.options,o=>o.text);
+function products(){ $('.grid').innerHTML=series.filter(a=>!sel.selectedIndex||a[1]===sel.selectedIndex).map(([name,n,p])=>'<article><label>'+materials[n]+'</label><h3>'+name+'</h3><p>'+p+'</p></article>').join('')}
+sel.onchange=products;products();
+$('input').oninput=e=>{let count=0;document.querySelectorAll('#wissen details').forEach(d=>{d.hidden=!d.textContent.toLowerCase().includes(e.target.value.trim().toLowerCase());if(!d.hidden)count++});$('#wissen div:last-child > p').hidden=!!count};
+const c=$('canvas'),g=c.getContext('2d'),motion=matchMedia('(prefers-reduced-motion: reduce)');
+let mode=0;
 function draw(){
- const w=innerWidth,h=innerHeight,d=Math.min(devicePixelRatio,2);
- c.width=w*d;c.height=h*d;g.scale(d,d);
- let seed=scene;
- function rand(){seed=seed*16807%2147483647;return seed/2147483647}
- const x=w*.79,y=h*.35,r=Math.min(w*.33,h*.42),hue=(250+scene*47)%360;
- const glow=g.createRadialGradient(x,y,0,x,y,r*1.6);
- glow.addColorStop(0,'hsl('+hue+',75%,46%)');glow.addColorStop(1,'transparent');
- g.fillStyle=glow;g.fillRect(0,0,w,h);
- for(let i=0;i<1500;i++){
- g.fillStyle='rgba(255,255,255,'+rand()*.82+')';g.fillRect(rand()*w,rand()*h,rand()*1.8,1.3)}
- g.translate(x,y);g.rotate(-.43);
- for(let i=0;i<75;i++){
- g.beginPath();g.ellipse(0,0,r*(.68+i*.01),r*(.18+i*.003),i*.004,0,Math.PI*2);
- g.strokeStyle='rgba(190,225,255,.13)';g.stroke()}
- const planet=g.createRadialGradient(r*.3,-r*.52,0,0,0,r*.62);
- planet.addColorStop(0,'#dcfff9');planet.addColorStop(.24,'hsl('+hue+',78%,62%)');planet.addColorStop(.85,'#0b0c1e');planet.addColorStop(1,'#171637');
- g.fillStyle=planet;g.beginPath();g.arc(0,0,r*.62,0,7);g.fill();
- document.querySelector('output').value='HIMMEL '+String(scene).padStart(2,'0')
+const w=c.clientWidth,h=c.clientHeight,m=w<=720,d=Math.min(devicePixelRatio,2);
+c.width=w*d;c.height=h*d;g.scale(d,d);g.translate(m?-w*.16:w*.41,h*(m?.49:.43));g.scale((m?w*1.35:w*.64)/900,h/700);
+let seed=197+mode;function rnd(){seed=seed*16807%2147483647;return seed/2147483647}
+g.globalCompositeOperation='lighter';
+for(let layer=2;layer>=0;layer--){
+let grad=g.createLinearGradient(0,0,900,0),color=['99,237,221','126,198,255','191,255,226'][mode];
+for(let [x,a] of [[0,0],[.12,.15],[.36,.98],[.52,.38],[.73,1],[1,.25]])grad.addColorStop(x,'rgba('+color+','+a+')');
+g.strokeStyle=grad;
+for(let i=0;i<580;i++){
+let t=rnd(),y=(t-.5)*140+layer*81,shift=t*160,noise=rnd()*16;
+g.beginPath();g.moveTo(-20,75+y);
+g.bezierCurveTo(200+shift,120+y+noise,240+shift,-410+y+mode*60,480+shift*.6,-147+y+noise);
+g.bezierCurveTo(680+shift,-10+y,720+shift,165-y*.45+layer*135,1030,-185+y);
+g.lineWidth=.25+rnd()*1.25;g.globalAlpha=(.04+rnd()**5*.42)*(1-layer*.23);g.stroke()
+}}
+for(let i=0;i<480;i++){g.globalAlpha=rnd()*.65;g.fillStyle='#92fff2';g.beginPath();g.arc(90+rnd()*830,rnd()*590-295,rnd()**4*2+.28,0,7);g.fill()}
+$('output').value='0'+(mode+1)+' / 03　'+materials[mode+1];
+if(!motion.matches)c.animate([{transform:'translateY(-1.3%)'},{transform:'translateY(1.3%)'}],{duration:4800,iterations:Infinity,direction:'alternate',easing:'ease-in-out'})
 }
-onresize=draw;document.querySelector('button').onclick=()=>{scene++;draw()};draw()
-</script>
-</html>
+function refresh(){c.getAnimations().forEach(a=>a.cancel());draw()}
+document.querySelectorAll('.controls button').forEach((b,i)=>b.onclick=()=>{mode=(mode+(i?1:2))%3;refresh();if(!motion.matches)c.animate([{opacity:.25},{opacity:1}],550)});
+refresh();new ResizeObserver(refresh).observe(c);motion.onchange=refresh;
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}));document.querySelectorAll('section:not(.hero)').forEach(s=>observer.observe(s))
+</script></body></html>
